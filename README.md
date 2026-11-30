@@ -100,10 +100,10 @@ Every skill carries a `mitre_attack` frontmatter list validated against **MITRE 
 
 ```bash
 # Option 1: npx (recommended)
-npx skills add mukul975/Anthropic-Cybersecurity-Skills
+npx skills add venkateshP-12/Anthropic-Cybersecurity-Skills
 
 # Option 2: Git clone
-git clone https://github.com/mukul975/Anthropic-Cybersecurity-Skills.git
+git clone https://github.com/venkateshP-12/Anthropic-Cybersecurity-Skills.git
 cd Anthropic-Cybersecurity-Skills
 ```
 
@@ -293,7 +293,7 @@ Frontmatter fields: `name` (kebab-case, 1–64 chars), `description` (keyword-ri
 | Exfiltration | TA0010 | Strong | DNS exfiltration, DLP controls, data loss detection |
 | Impact | TA0040 | Strong | Ransomware defense, encryption analysis, recovery |
 
-An **ATT&CK Navigator layer file** is included in the [v1.0.0 release assets](https://github.com/mukul975/Anthropic-Cybersecurity-Skills/releases/tag/v1.0.0) for visual coverage mapping. 
+An **ATT&CK Navigator layer file** is included in the [v1.0.0 release assets](https://github.com/venkateshP-12/Anthropic-Cybersecurity-Skills/releases/tag/v1.0.0) for visual coverage mapping. 
 
 > **Note:** ATT&CK v19 lands April 28, 2026 — splitting Defense Evasion (TA0005) into two new tactics: *Stealth* and *Impair Defenses*.  Skill mappings will be updated in a forthcoming release.
 
@@ -370,11 +370,11 @@ All platforms that support the [agentskills.io](https://agentskills.io) standard
 
 ## Star history
 
-<a href="https://star-history.dera.page/#mukul975/Anthropic-Cybersecurity-Skills&Date">
+<a href="https://star-history.dera.page/#venkateshP-12/Anthropic-Cybersecurity-Skills&Date">
  <picture>
    <source media="(prefers-color-scheme: dark)" srcset="https://star-history.dera.page/svg?repos=mukul975/Anthropic-Cybersecurity-Skills&type=Date&theme=dark" />
    <source media="(prefers-color-scheme: light)" srcset="https://star-history.dera.page/svg?repos=mukul975/Anthropic-Cybersecurity-Skills&type=Date" />
-   <img alt="Star History Chart" src="https://star-history.dera.page/svg?repos=mukul975/Anthropic-Cybersecurity-Skills&type=Date" width="100%" />
+   <img alt="Star History Chart" src="https://star-history.dera.page/svg?repos=venkateshP-12/Anthropic-Cybersecurity-Skills&type=Date" width="100%" />
  </picture>
 </a>
 
@@ -382,9 +382,9 @@ All platforms that support the [agentskills.io](https://agentskills.io) standard
 
 | Version | Date | Highlights |
 |---|---|---|
-| [v1.0.0](https://github.com/mukul975/Anthropic-Cybersecurity-Skills/releases/tag/v1.0.0) | March 11, 2026 | 734 skills · 26 domains · MITRE ATT&CK + NIST CSF 2.0 mapping · ATT&CK Navigator layer |
+| [v1.0.0](https://github.com/venkateshP-12/Anthropic-Cybersecurity-Skills/releases/tag/v1.0.0) | March 11, 2026 | 734 skills · 26 domains · MITRE ATT&CK + NIST CSF 2.0 mapping · ATT&CK Navigator layer |
 
-Skills have continued to grow on `main` since v1.0.0 — the library now contains **818 skills** with **6-framework mapping**  (MITRE ATLAS, D3FEND, NIST AI RMF, and the MITRE Fight Fraud Framework added post-release).  Check [Releases](https://github.com/mukul975/Anthropic-Cybersecurity-Skills/releases) for the latest tagged version.
+Skills have continued to grow on `main` since v1.0.0 — the library now contains **818 skills** with **6-framework mapping**  (MITRE ATLAS, D3FEND, NIST AI RMF, and the MITRE Fight Fraud Framework added post-release).  Check [Releases](https://github.com/venkateshP-12/Anthropic-Cybersecurity-Skills/releases) for the latest tagged version.
 
 ## Contributing
 
@@ -394,9 +394,9 @@ This project grows through community contributions. Here is how to get involved:
 
 **Improve existing skills** — Add framework mappings, fix workflows, update tool references, or contribute scripts and templates. Deepening a skill that already exists is worth as much to this library as adding a new one.
 
-**Report issues** — Found an inaccurate procedure or broken script? [Open an issue](https://github.com/mukul975/Anthropic-Cybersecurity-Skills/issues).
+**Report issues** — Found an inaccurate procedure or broken script? [Open an issue](https://github.com/venkateshP-12/Anthropic-Cybersecurity-Skills/issues).
 
-Every PR is reviewed for technical accuracy and agentskills.io standard compliance. I do that review myself, and the queue is currently longer than I would like — some pull requests have been open for months. I am working through them, and small, focused PRs move fastest. Check [good first issues](https://github.com/mukul975/Anthropic-Cybersecurity-Skills/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) for a starting point.
+Every PR is reviewed for technical accuracy and agentskills.io standard compliance. I do that review myself, and the queue is currently longer than I would like — some pull requests have been open for months. I am working through them, and small, focused PRs move fastest. Check [good first issues](https://github.com/venkateshP-12/Anthropic-Cybersecurity-Skills/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) for a starting point.
 
 This project follows the [Contributor Covenant](https://www.contributor-covenant.org/). By participating, you agree to uphold this code.
 
@@ -406,7 +406,7 @@ This library is built by the community. Thank you to everyone who has contribute
 
 <!-- contributors:start -->
 <p align="center">
-<a href="https://github.com/mukul975" title="mukul975 — maintainer"><img src="https://github.com/mukul975.png?size=100" width="72" height="72" alt="@mukul975"></a>
+<a href="https://github.com/venkateshP-12" title="venkateshP-12 — maintainer"><img src="https://github.com/venkateshP-12.png?size=100" width="72" height="72" alt="@venkateshP-12"></a>
 <a href="https://github.com/valorisa" title="valorisa — 18 contributions"><img src="https://github.com/valorisa.png?size=100" width="72" height="72" alt="@valorisa"></a>
 <a href="https://github.com/juliosuas" title="juliosuas — 13 contributions"><img src="https://github.com/juliosuas.png?size=100" width="72" height="72" alt="@juliosuas"></a>
 <a href="https://github.com/Daytona39264" title="Daytona39264 — 3 contributions"><img src="https://github.com/Daytona39264.png?size=100" width="72" height="72" alt="@Daytona39264"></a>
@@ -427,8 +427,8 @@ This library is built by the community. Thank you to everyone who has contribute
 
 ## Community
 
-💬 [Discussions](https://github.com/mukul975/Anthropic-Cybersecurity-Skills/discussions) — Questions, ideas, and roadmap conversations
-🐛 [Issues](https://github.com/mukul975/Anthropic-Cybersecurity-Skills/issues) — Bug reports and feature requests
+💬 [Discussions](https://github.com/venkateshP-12/Anthropic-Cybersecurity-Skills/discussions) — Questions, ideas, and roadmap conversations
+🐛 [Issues](https://github.com/venkateshP-12/Anthropic-Cybersecurity-Skills/issues) — Bug reports and feature requests
 🔒 [Security Policy](SECURITY.md) — Responsible disclosure process (48-hour acknowledgment) 
 
 ## Citation
@@ -440,7 +440,7 @@ If you use this project in research or publications:
   author       = {Jangra, Mahipal},
   title        = {Anthropic Cybersecurity Skills},
   year         = {2026},
-  url          = {https://github.com/mukul975/Anthropic-Cybersecurity-Skills},
+  url          = {https://github.com/venkateshP-12/Anthropic-Cybersecurity-Skills},
   license      = {Apache-2.0},
   note         = {818 structured cybersecurity skills for AI agents,
                   mapped to MITRE ATT\&CK, NIST CSF 2.0, MITRE ATLAS,
@@ -458,8 +458,8 @@ This project is licensed under the [Apache License 2.0](LICENSE). You are free t
 
 **If this project helps your security work, consider giving it a ⭐**
 
-[⭐ Star](https://github.com/mukul975/Anthropic-Cybersecurity-Skills/stargazers) · [🍴 Fork](https://github.com/mukul975/Anthropic-Cybersecurity-Skills/fork) · [💬 Discuss](https://github.com/mukul975/Anthropic-Cybersecurity-Skills/discussions) · [📝 Contribute](CONTRIBUTING.md)
+[⭐ Star](https://github.com/venkateshP-12/Anthropic-Cybersecurity-Skills/stargazers) · [🍴 Fork](https://github.com/venkateshP-125/Anthropic-Cybersecurity-Skills/fork) · [💬 Discuss](https://github.com/venkateshP-12/Anthropic-Cybersecurity-Skills/discussions) · [📝 Contribute](CONTRIBUTING.md)
 
-Community project by [@mukul975](https://github.com/mukul975). Not affiliated with Anthropic PBC.
+Community project by [@venkateshP-12](https://github.com/venkateshP-12). Not affiliated with Anthropic PBC.
 
 </div>
